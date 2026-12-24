@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+ui/typings/
+ui/screenshots/
+*.rhl
+*.3dmbak
+.DS_Store
+.venv/

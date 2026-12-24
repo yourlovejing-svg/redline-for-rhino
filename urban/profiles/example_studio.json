@@ -1,0 +1,16 @@
+{
+  "name": "Example studio (tropical green-finger schemes)",
+  "rules": {
+    "R01": {"params": {"min_m": 30}, "rationale": "Our fingers carry a 6 m path, two tree rows and a 12 m swale."},
+    "R07": {"params": {"max_m": 300}},
+    "R10": {"params": {"min": 0.2}},
+    "R13": {"params": {"within_m": 60, "max_floors": 5}}
+  },
+  "add_rules": [
+    {"id": "F01", "kind": "max_metric", "stage": "S9_buildings", "severity": "warning",
+     "title": "No towers above 25 floors", "params": {"metric": "max_floors", "max": 25},
+     "rationale": "Studio stance for this client: mid-rise district, towers only at the interchange.",
+     "source": "Firm profile"}
+  ],
+  "assumptions": {"unit_gfa_m2": 70, "household_size": 4.1}
+}

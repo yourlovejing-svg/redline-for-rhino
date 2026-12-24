@@ -1,0 +1,295 @@
+{
+ "added_ids_in_after_3dm": {
+  "tower_t1": "70f852c1-0d48-561c-ae7f-16d0f4c897dc",
+  "tower_t2": "96f98a9b-cf14-5cdd-a7b3-5386b8ddb304",
+  "tower_t3": "3d361353-b11a-54dd-88e2-2572198c659b"
+ },
+ "baseline_ids": {
+  "bldg_a": "789f694a-a599-5e95-b8ff-b7e45af87517",
+  "bldg_b": "7d8de673-a86d-5e8d-ba9e-2926636fe94b",
+  "bldg_c": "d1ad388a-d5a1-5bbf-b69e-a230e3ce1aec",
+  "bldg_d": "7a754e96-cf08-513a-a219-656d893ce069",
+  "bldg_e": "a71f70e8-7ccf-5319-ab14-db948b20b4e1",
+  "bldg_f": "c6ea3481-2bb5-526e-8eb9-e3071afe7d50",
+  "bldg_g": "b86bddcb-f3bf-53b8-b688-0b7307b999cc",
+  "bldg_h": "a02cfa75-2fc0-5d9b-a319-a5a0f94d1e45",
+  "bldg_i": "810669b5-4ec2-5f48-a496-bafd7ada3a26",
+  "bollard_01": "5d102c33-b109-5498-8289-98f9844760f7",
+  "bollard_02": "874300d4-c92c-57c5-9aa6-f77be95cf3c2",
+  "bollard_03": "9274aff9-57f1-55f5-a1ac-413f6781434b",
+  "bollard_04": "6b111e15-f197-552b-a651-bf6d49420a65",
+  "bollard_05": "c76642c3-c481-5451-a51a-0d8752d7ec61",
+  "bollard_06": "51121bca-aa07-5d2b-bcdd-7a1488b0c440",
+  "bollard_07": "12862890-77a4-5607-abbc-30738a3b932e",
+  "bollard_08": "f03f7f42-a4a3-5815-bd4d-58ede7611b5c",
+  "bollard_09": "809ecbab-e13a-532d-8e19-6ec31d255cd4",
+  "bollard_10": "9b4b2ab6-a02b-5e20-8ebe-34595c6a6797",
+  "bollard_11": "354e7f92-eb56-5117-8db0-4e3c8eb75bfd",
+  "bollard_12": "2c3ff39f-1927-512a-987d-80a1f903dbb7",
+  "bollard_13": "436d0cbe-ac32-5c2c-b41e-0045c8df4962",
+  "bollard_14": "440efcc4-a962-59fd-a8a7-e8739be1be3a",
+  "bollard_15": "12818a2e-0177-55a6-aa1d-f7bb7b1081a4",
+  "bollard_16": "5c61b1dc-740e-5f56-b988-2f3c4972385d",
+  "bollard_17": "94dca9b3-5aa6-5a3e-938c-fa9389140871",
+  "bollard_18": "08df3eb8-ffa2-54a7-b980-7bdcdae4330b",
+  "bollard_19": "4183da54-be45-5a37-b08c-1d84abfca152",
+  "bollard_20": "6f943ea8-7630-5369-a717-7069875d81d9",
+  "ctx_e1": "3cb44d8f-e28f-5b4b-86c0-1999f84968b1",
+  "ctx_n1": "bbc29b99-4e8e-5cb4-82ff-a02ee19affa7",
+  "ctx_n2": "a8d5c830-864b-5b80-ac83-c17c1c23338d",
+  "ctx_s1": "960f6952-0384-5933-87c6-2c56a8dd35dc",
+  "curb_block": "0285c735-5cea-5055-9c13-4c7a4e601308",
+  "curb_e": "454314cf-eaaa-54c6-8ba8-0063522a9d93",
+  "curb_n": "0f537fb7-c47a-5ad4-9d6d-cd45b79d38ca",
+  "curb_s": "7ab0ff06-088e-5970-a5b3-b03e7ac9e24e",
+  "label": "fb815883-1600-598f-8355-508ad549fb92",
+  "park": "f80956a5-5c41-53cc-be9f-e0cef34a91d8",
+  "st_east": "61f3d8b2-8c87-5b1b-8017-9ad67004bac7",
+  "st_north": "9403082b-03e2-5790-b8f5-c137992d4005",
+  "st_south": "f47b4149-96de-5436-901f-96f862a37464",
+  "st_west": "05c925b5-393a-5856-86a6-9023cf7f4e45",
+  "terrain": "fed27e60-ee06-551f-9ac6-56fd91b59d67",
+  "tower_existing": "31a12573-fdb6-5891-b606-2ab100d78db9",
+  "tree_1": "dddbd1a7-0525-5191-a976-44bd260edbec",
+  "tree_2": "2d3be1e8-11a2-5ab3-9ef8-a2ed186edb90",
+  "tree_3": "97a49c98-f85c-5d2b-b5ad-b8d08fc39ee9",
+  "tree_4": "58971792-a3ee-5f0a-a216-827db2987e9c",
+  "tree_5": "bf3a7d96-c4f9-5c49-bae5-37d61709801e"
+ },
+ "scenario": "s1_tower_proposal",
+ "steps": [
+  {
+   "label": "RunPythonScript",
+   "note": "agent script: add three towers (+ harmless noise)",
+   "ops": [
+    {
+     "op": "add",
+     "spec": {
+      "color": null,
+      "geom": {
+       "footprint": [
+        [
+         56,
+         6
+        ],
+        [
+         72,
+         6
+        ],
+        [
+         72,
+         19
+        ],
+        [
+         56,
+         19
+        ]
+       ],
+       "height": 75.0,
+       "type": "extrusion",
+       "z0": 0.0
+      },
+      "key": "tower_t1",
+      "layer": "Massing::Towers",
+      "name": "Tower T1"
+     }
+    },
+    {
+     "op": "add",
+     "spec": {
+      "color": null,
+      "geom": {
+       "footprint": [
+        [
+         52,
+         83
+        ],
+        [
+         68,
+         83
+        ],
+        [
+         68,
+         93
+        ],
+        [
+         52,
+         93
+        ]
+       ],
+       "height": 45.0,
+       "type": "extrusion",
+       "z0": 0.0
+      },
+      "key": "tower_t2",
+      "layer": "Massing::Towers",
+      "name": "Tower T2"
+     }
+    },
+    {
+     "op": "add",
+     "spec": {
+      "color": null,
+      "geom": {
+       "footprint": [
+        [
+         104,
+         30
+        ],
+        [
+         126,
+         30
+        ],
+        [
+         126,
+         52
+        ],
+        [
+         104,
+         52
+        ]
+       ],
+       "height": 140.0,
+       "type": "extrusion",
+       "z0": 0.0
+      },
+      "key": "tower_t3",
+      "layer": "Massing::Towers",
+      "name": "Tower T3"
+     }
+    },
+    {
+     "key": "bldg_a",
+     "op": "touch_attrs"
+    },
+    {
+     "key": "bldg_b",
+     "op": "translate",
+     "vector": [
+      1e-09,
+      -1e-09,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "_Delete",
+   "note": "remove low building C (replaced by tower T1)",
+   "ops": [
+    {
+     "key": "bldg_c",
+     "op": "delete"
+    }
+   ]
+  },
+  {
+   "label": "_Move",
+   "note": "shift building D 4 m east",
+   "ops": [
+    {
+     "key": "bldg_d",
+     "op": "translate",
+     "vector": [
+      4.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "_Move",
+   "note": "shift building E 3.5 m south",
+   "ops": [
+    {
+     "key": "bldg_e",
+     "op": "translate",
+     "vector": [
+      0.0,
+      -3.5,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "RunPythonScript",
+   "note": "agent script: raise F, reclassify G, highlight H, rename tower",
+   "ops": [
+    {
+     "height": 33.0,
+     "key": "bldg_f",
+     "op": "set_height"
+    },
+    {
+     "key": "bldg_g",
+     "layer": "Massing::Towers",
+     "op": "set_layer"
+    },
+    {
+     "color": [
+      255,
+      140,
+      0
+     ],
+     "key": "bldg_h",
+     "op": "set_color"
+    },
+    {
+     "key": "tower_existing",
+     "name": "Tower 1 (existing)",
+     "op": "rename"
+    },
+    {
+     "center": [
+      70.0,
+      45.0,
+      0.0
+     ],
+     "degrees": 120.0,
+     "key": "terrain",
+     "op": "rotate"
+    },
+    {
+     "center": [
+      70.0,
+      45.0,
+      0.0
+     ],
+     "degrees": 120.0,
+     "key": "terrain",
+     "op": "rotate"
+    },
+    {
+     "center": [
+      70.0,
+      45.0,
+      0.0
+     ],
+     "degrees": 120.0,
+     "key": "terrain",
+     "op": "rotate"
+    }
+   ]
+  },
+  {
+   "label": "_Rotate",
+   "note": "align building I 15 degrees to the street grid",
+   "ops": [
+    {
+     "center": [
+      89.0,
+      69.0,
+      0.0
+     ],
+     "degrees": 15.0,
+     "key": "bldg_i",
+     "op": "rotate"
+    }
+   ]
+  }
+ ],
+ "tolerance": 0.001,
+ "units": "Meters"
+}

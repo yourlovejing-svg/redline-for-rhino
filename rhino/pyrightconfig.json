@@ -1,0 +1,9 @@
+{
+  "include": ["."],
+  "exclude": ["typings", "tests", "**/__pycache__"],
+  "pythonVersion": "3.9",
+  "typeCheckingMode": "basic",
+  "stubPath": "typings",
+  "extraPaths": ["..", "../ui/typings"],
+  "reportMissingModuleSource": "none"
+}

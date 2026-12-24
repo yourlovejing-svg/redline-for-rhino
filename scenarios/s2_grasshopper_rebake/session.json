@@ -1,0 +1,175 @@
+{
+ "added_ids_in_after_3dm": {
+  "bollard_new_1": "a768ff9b-4c18-52fd-ac56-6754683589cc",
+  "bollard_new_2": "1e874a88-f829-559e-95ee-d88c3d3f4e7d",
+  "bollard_new_3": "87ae795a-4bb0-5a3a-ae54-89ff275f2531",
+  "tree_1_rebaked": "20162ab1-5228-586b-a0ae-04da0d4227b4",
+  "tree_2_rebaked": "c43e2cab-d01d-53a9-a497-33ba5235166f",
+  "tree_3_rebaked": "d3a028f1-cb48-5b7d-8359-19fce4348571",
+  "tree_4_rebaked": "1b9b4fe4-237a-5b83-8166-7860870324d1",
+  "tree_5_rebaked": "b38c1fd8-c199-5525-9163-b37354fc3b29"
+ },
+ "baseline_ids": {
+  "bldg_a": "8e3d2c7c-ea9a-5730-8b50-5de4aa997851",
+  "bldg_b": "4439966e-1833-5053-8215-6ceb5fa5e465",
+  "bldg_c": "2b8ea49b-bde1-5cce-be6b-06a3b1822729",
+  "bldg_d": "057412b1-6726-5418-a646-9cba110477bb",
+  "bldg_e": "df584eb5-1bbe-5b13-8379-df0c3e707f75",
+  "bldg_f": "d69edcba-2375-55f8-93f3-660a77b51fd5",
+  "bldg_g": "0437a490-1083-5099-b8f7-d4b87aa1aa86",
+  "bldg_h": "c6c4793a-6db9-5b51-9785-739c7bb9c0a2",
+  "bldg_i": "7297932e-38fd-55cb-aaf3-7316ee8ff467",
+  "bollard_01": "450f8eda-8185-5782-ae17-4077c3b1df4f",
+  "bollard_02": "bdece794-2dd9-57d7-acb8-159e83d8b516",
+  "bollard_03": "e9db7996-de22-5323-b4b8-43c9dc6f999e",
+  "bollard_04": "6ba77701-8f6f-522b-b8b9-dc85b25f5f70",
+  "bollard_05": "3ca9cc18-cdb6-5f68-91e8-57f04f5fc0c0",
+  "bollard_06": "b07e735b-8554-597b-b469-9aaf57b4422f",
+  "bollard_07": "34dbab0f-85b6-573b-af04-ae467d0e1e88",
+  "bollard_08": "756875f2-56b8-56fe-a10d-47d55c8feea9",
+  "bollard_09": "65981acf-8e04-519f-9a06-07a1b0b4a7ee",
+  "bollard_10": "99ced110-61fa-5749-acf7-d4bbdb4b4191",
+  "bollard_11": "0d8c64b5-e980-59b4-bae8-be30c68d92f5",
+  "bollard_12": "390f0809-46cb-52d1-80cc-6b1aa6e6287d",
+  "bollard_13": "2df24843-bec4-565b-9c67-e5f15b06cfb6",
+  "bollard_14": "af850081-7db3-51cd-90c8-9cf643d0f216",
+  "bollard_15": "2f812bf7-f83f-50f2-b582-535f8e579766",
+  "bollard_16": "c6a5c234-eba1-5961-b22c-ca9393ee2437",
+  "bollard_17": "6827dce8-edd0-57f1-8ff6-4febdf35e041",
+  "bollard_18": "7d02519e-3c83-5dd8-ae3e-21b304ecd91d",
+  "bollard_19": "53c999cc-3912-583a-9e8a-30b7840bff53",
+  "bollard_20": "bd6d034a-4859-5280-933a-2a03a28a0faa",
+  "ctx_e1": "38740291-9cda-5747-905b-ead2769d4dfa",
+  "ctx_n1": "28043553-a5f0-56d1-bcbb-46f634e9fc1e",
+  "ctx_n2": "ce368934-b42a-55a5-9627-b0ffef4baae5",
+  "ctx_s1": "d2eb8ea2-e1ce-5ef8-8d3a-c21871c0d01a",
+  "curb_block": "b31fb370-a9de-5779-9164-0610eb2c53df",
+  "curb_e": "a17e2b12-a039-5fa1-96bb-a640bcf16aeb",
+  "curb_n": "50b4a8e6-af06-5ced-8010-9a3eeec0e90c",
+  "curb_s": "5828b95c-18b1-5f3b-bae8-09fba90283fd",
+  "label": "022094ea-ca00-56c8-a375-e230371f6e49",
+  "park": "e44dde00-bdb0-5f07-9a00-a463fb384554",
+  "st_east": "ba45a53a-4541-52c3-a087-c11ecdc00f65",
+  "st_north": "f449ea10-03ea-512c-9910-d5f4fd912867",
+  "st_south": "e378bedb-7d53-5900-b973-be73472ff187",
+  "st_west": "4187053e-35fa-56c9-8a3a-2467cc02b951",
+  "terrain": "2f86e89d-f955-55ca-854f-aae015cd942f",
+  "tower_existing": "d39c348f-97e0-51cb-8bd7-13c1aadd91dc",
+  "tree_1": "8fa3a1b1-eadd-56d0-8ade-be515c835bd7",
+  "tree_2": "cf9344c6-d1f5-5f8c-ba4a-b9900b12ff7b",
+  "tree_3": "5736abae-fc68-56e1-a2a6-a49c53c97c11",
+  "tree_4": "7e68f103-a894-5c07-ae32-3cef6badbeb7",
+  "tree_5": "55d2b0ff-d423-5c79-b603-8f483744f073"
+ },
+ "scenario": "s2_grasshopper_rebake",
+ "steps": [
+  {
+   "label": "GrasshopperBake",
+   "note": "re-bake of the tree component: same trees, new GUIDs",
+   "ops": [
+    {
+     "key": "tree_1",
+     "new_key": "tree_1_rebaked",
+     "op": "rebake"
+    },
+    {
+     "key": "tree_2",
+     "new_key": "tree_2_rebaked",
+     "op": "rebake"
+    },
+    {
+     "key": "tree_3",
+     "new_key": "tree_3_rebaked",
+     "op": "rebake"
+    },
+    {
+     "key": "tree_4",
+     "new_key": "tree_4_rebaked",
+     "op": "rebake"
+    },
+    {
+     "key": "tree_5",
+     "new_key": "tree_5_rebaked",
+     "op": "rebake"
+    }
+   ]
+  },
+  {
+   "label": "RunPythonScript",
+   "note": "agent script: relocate three bollards to the park's north edge",
+   "ops": [
+    {
+     "key": "bollard_03",
+     "op": "delete"
+    },
+    {
+     "key": "bollard_09",
+     "op": "delete"
+    },
+    {
+     "key": "bollard_15",
+     "op": "delete"
+    },
+    {
+     "op": "add",
+     "spec": {
+      "color": null,
+      "geom": {
+       "center": [
+        40.0,
+        56.5,
+        0.0
+       ],
+       "height": 1.0,
+       "radius": 0.125,
+       "type": "cylinder"
+      },
+      "key": "bollard_new_1",
+      "layer": "Streets",
+      "name": "Bollard"
+     }
+    },
+    {
+     "op": "add",
+     "spec": {
+      "color": null,
+      "geom": {
+       "center": [
+        50.0,
+        56.5,
+        0.0
+       ],
+       "height": 1.0,
+       "radius": 0.125,
+       "type": "cylinder"
+      },
+      "key": "bollard_new_2",
+      "layer": "Streets",
+      "name": "Bollard"
+     }
+    },
+    {
+     "op": "add",
+     "spec": {
+      "color": null,
+      "geom": {
+       "center": [
+        60.0,
+        56.5,
+        0.0
+       ],
+       "height": 1.0,
+       "radius": 0.125,
+       "type": "cylinder"
+      },
+      "key": "bollard_new_3",
+      "layer": "Streets",
+      "name": "Bollard"
+     }
+    }
+   ]
+  }
+ ],
+ "tolerance": 0.001,
+ "units": "Meters"
+}

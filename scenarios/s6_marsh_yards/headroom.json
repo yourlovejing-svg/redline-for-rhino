@@ -1,0 +1,56 @@
+{
+ "baseline_residential_sf": 4119192.3657386815,
+ "baseline_gfa_sf": 5618101.00434977,
+ "cases": [
+  {
+   "case": "rules as approved",
+   "add_sf": 85498.84065441853,
+   "pct": 2.075621458360474,
+   "homes": 85.49884065441853,
+   "engine_fails": []
+  },
+  {
+   "case": "phase caps lifted",
+   "add_sf": 161887.15850326483,
+   "pct": 3.9300703664572394,
+   "homes": 161.88715850326483,
+   "engine_fails": [
+    "M01"
+   ]
+  },
+  {
+   "case": "total lifted",
+   "add_sf": 85498.84065441853,
+   "pct": 2.075621458360474,
+   "homes": 85.49884065441853,
+   "engine_fails": []
+  },
+  {
+   "case": "FAR lifted",
+   "add_sf": 85498.84065441853,
+   "pct": 2.075621458360474,
+   "homes": 85.49884065441853,
+   "engine_fails": []
+  },
+  {
+   "case": "height caps lifted",
+   "add_sf": 85715.21901368538,
+   "pct": 2.0808743900047104,
+   "homes": 85.71521901368538,
+   "engine_fails": [
+    "M04"
+   ]
+  },
+  {
+   "case": "phase caps, total, FAR lifted; heights kept",
+   "add_sf": 5102866.372182386,
+   "pct": 123.88026387467109,
+   "homes": 5102.866372182386,
+   "engine_fails": [
+    "M01",
+    "M02",
+    "M03"
+   ]
+  }
+ ]
+}

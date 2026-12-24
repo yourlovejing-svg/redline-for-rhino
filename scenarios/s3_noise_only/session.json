@@ -1,0 +1,228 @@
+{
+ "added_ids_in_after_3dm": {},
+ "baseline_ids": {
+  "bldg_a": "84ac28c3-d172-5df6-b71c-779149c95d44",
+  "bldg_b": "d943fb03-2822-5e14-a1d5-b0e470a8f577",
+  "bldg_c": "d9c534cd-17af-5fb6-b158-45fdf2dc59b6",
+  "bldg_d": "ea122c04-2202-5cd7-8930-a8671a869680",
+  "bldg_e": "95e895e0-0f21-57c3-8573-ceb8cbb35556",
+  "bldg_f": "f2ac8bea-aa4c-5ded-bcc6-76cadea1cd8f",
+  "bldg_g": "1ea5208c-1754-56d0-a005-caacc20aa6ba",
+  "bldg_h": "4c80c8f1-8e45-5817-8faf-ba37048a4c5e",
+  "bldg_i": "7e0680d0-c622-5edb-a690-88b59586f688",
+  "bollard_01": "d4f1b82f-cc73-5899-a86d-e3bf01d972bb",
+  "bollard_02": "a3769108-4deb-5797-aaea-70dd15fc6209",
+  "bollard_03": "a45f3eb1-4b42-58f0-8d7e-a06c83cbf08f",
+  "bollard_04": "8c2f28ae-9962-5885-9868-40197908b540",
+  "bollard_05": "4d78d00f-e156-5048-b5d7-c8a8372ff053",
+  "bollard_06": "b3759e69-d4ac-59c1-b236-8b4290b29b5f",
+  "bollard_07": "10de314f-1651-581a-b71f-621052bf7f79",
+  "bollard_08": "7914c457-25b9-5b4c-ba72-905966beba76",
+  "bollard_09": "516f7324-1f09-54e3-a9fe-a9706868aeeb",
+  "bollard_10": "0756b4ce-c9eb-55a5-bcc2-213ab9c54791",
+  "bollard_11": "5bcfba7c-ab22-5535-8d6b-36d12075d9c1",
+  "bollard_12": "1057ff4d-3035-565e-8bcf-93c48933cb07",
+  "bollard_13": "259d980e-b25d-5119-9c02-1ee64a45b91b",
+  "bollard_14": "214bd19f-30ab-5e78-8b70-dff4d5886484",
+  "bollard_15": "d5d811d8-8abc-59eb-8cc4-37333be039fe",
+  "bollard_16": "44df7e7a-c241-54dd-b8e2-6b44071366e4",
+  "bollard_17": "b015604a-afcb-5d8d-ae16-e1772ece69a1",
+  "bollard_18": "19a3f8a6-10d1-51b2-a7f7-157aa080f52e",
+  "bollard_19": "354a669a-c735-5da1-8fc8-ec8690d474ea",
+  "bollard_20": "fabf1104-d0b4-5a41-8964-e928e6303228",
+  "ctx_e1": "27046f72-9e7a-5214-a5f9-5988def8ee79",
+  "ctx_n1": "93fd9bc1-ade3-5e27-afb5-be788f464933",
+  "ctx_n2": "c4669604-4b51-591f-9bf8-049bb1051146",
+  "ctx_s1": "7678d5cc-7097-53dd-93fe-ece14e81358f",
+  "curb_block": "607423d0-fde0-552c-8f0c-cabbec081ea8",
+  "curb_e": "30c84c0d-2e7f-52eb-a868-824d2397a849",
+  "curb_n": "32f5ea2c-e8c6-5de6-b18f-815b0539aa67",
+  "curb_s": "eaa63fe1-2d83-5106-9da9-3563c227cdaa",
+  "label": "7446333e-9718-5ef4-947e-66c02ae9d563",
+  "park": "1f5aa42e-d144-5b4d-8d15-4dc82dfa4627",
+  "st_east": "37f247a6-5b28-5b12-8dbc-4e5ea87b9af8",
+  "st_north": "f69a2aca-d590-5ea4-b57c-9b34a322e88a",
+  "st_south": "eac1cbab-8397-5e2e-8e6a-3f46cdc89f0f",
+  "st_west": "4a06d51b-d85b-5b4d-8285-2622f2f0977c",
+  "terrain": "8ac83619-0068-54a2-876a-431e8ff49738",
+  "tower_existing": "b4a43950-43a2-5577-ab03-8936ab8df930",
+  "tree_1": "338fa475-3f33-5dc9-aa8b-b362e059d0fe",
+  "tree_2": "3e5af10c-b68b-50aa-8eee-0c7851d1c576",
+  "tree_3": "85ed9639-6df0-543b-8976-1449083ce906",
+  "tree_4": "c817ecd4-9028-5796-b95d-285b4c6cba72",
+  "tree_5": "45c21fcd-5ea2-5efa-a38e-22fe0e39e0b1"
+ },
+ "scenario": "s3_noise_only",
+ "steps": [
+  {
+   "label": "RunPythonScript",
+   "note": "re-commit identical attributes on every base building",
+   "ops": [
+    {
+     "key": "bldg_a",
+     "op": "touch_attrs"
+    },
+    {
+     "key": "bldg_b",
+     "op": "touch_attrs"
+    },
+    {
+     "key": "bldg_c",
+     "op": "touch_attrs"
+    },
+    {
+     "key": "bldg_d",
+     "op": "touch_attrs"
+    },
+    {
+     "key": "bldg_e",
+     "op": "touch_attrs"
+    },
+    {
+     "key": "bldg_f",
+     "op": "touch_attrs"
+    },
+    {
+     "key": "bldg_g",
+     "op": "touch_attrs"
+    },
+    {
+     "key": "bldg_h",
+     "op": "touch_attrs"
+    },
+    {
+     "key": "bldg_i",
+     "op": "touch_attrs"
+    }
+   ]
+  },
+  {
+   "label": "_Move",
+   "note": "move building B by 0.3 mm (below the 1 mm model tolerance)",
+   "ops": [
+    {
+     "key": "bldg_b",
+     "op": "translate",
+     "vector": [
+      0.0003,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "_Move",
+   "note": "move building D +0.1 m three times, then -0.3 m (float residue only)",
+   "ops": [
+    {
+     "key": "bldg_d",
+     "op": "translate",
+     "vector": [
+      0.1,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "key": "bldg_d",
+     "op": "translate",
+     "vector": [
+      0.1,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "key": "bldg_d",
+     "op": "translate",
+     "vector": [
+      0.1,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "key": "bldg_d",
+     "op": "translate",
+     "vector": [
+      -0.3,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "_Rotate",
+   "note": "rotate the terrain mesh a full turn in three steps",
+   "ops": [
+    {
+     "center": [
+      70.0,
+      45.0,
+      0.0
+     ],
+     "degrees": 120.0,
+     "key": "terrain",
+     "op": "rotate"
+    },
+    {
+     "center": [
+      70.0,
+      45.0,
+      0.0
+     ],
+     "degrees": 120.0,
+     "key": "terrain",
+     "op": "rotate"
+    },
+    {
+     "center": [
+      70.0,
+      45.0,
+      0.0
+     ],
+     "degrees": 120.0,
+     "key": "terrain",
+     "op": "rotate"
+    }
+   ]
+  },
+  {
+   "label": "RunPythonScript",
+   "note": "nudge curves by 1e-9 m and back",
+   "ops": [
+    {
+     "key": "park",
+     "op": "translate",
+     "vector": [
+      1e-09,
+      1e-09,
+      0.0
+     ]
+    },
+    {
+     "key": "st_east",
+     "op": "translate",
+     "vector": [
+      0.0,
+      2e-09,
+      0.0
+     ]
+    },
+    {
+     "key": "park",
+     "op": "translate",
+     "vector": [
+      -1e-09,
+      -1e-09,
+      0.0
+     ]
+    }
+   ]
+  }
+ ],
+ "tolerance": 0.001,
+ "units": "Meters"
+}

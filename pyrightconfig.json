@@ -1,0 +1,13 @@
+{
+  "include": ["rhino", "ui", "urban"],
+  "exclude": ["**/tests", "**/__pycache__", "**/typings", "ui/tools", "ui/screenshots", "fakerhino", "e2e"],
+  "stubPath": "ui/typings",
+  "pythonVersion": "3.9",
+  "typeCheckingMode": "basic",
+  "reportMissingModuleSource": "none",
+  "reportMissingImports": "warning",
+  "reportAttributeAccessIssue": "error",
+  "reportCallIssue": "error",
+  "reportArgumentType": "error",
+  "reportOptionalMemberAccess": "warning"
+}

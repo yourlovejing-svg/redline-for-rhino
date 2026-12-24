@@ -1,0 +1,14 @@
+{
+  "include": ["."],
+  "exclude": ["tests", "tools", "typings", "**/__pycache__", "screenshots"],
+  "pythonVersion": "3.9",
+  "typeCheckingMode": "basic",
+  "stubPath": "typings",
+  "extraPaths": [".."],
+  "reportMissingModuleSource": "none",
+  "reportMissingImports": "warning",
+  "reportAttributeAccessIssue": "error",
+  "reportCallIssue": "error",
+  "reportArgumentType": "error",
+  "reportOptionalMemberAccess": "warning"
+}

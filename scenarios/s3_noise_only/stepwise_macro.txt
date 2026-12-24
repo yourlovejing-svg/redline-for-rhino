@@ -1,0 +1,3 @@
+# Paste into Rhino's command line (replace <repo> with the repository folder). Runs the agent
+# session one step per top-level command, so AgentReview groups changes into 5 steps.
+_-ScriptEditor _R "<repo>/scenarios/s3_noise_only/simulate_agent_stepwise.py" _-ScriptEditor _R "<repo>/scenarios/s3_noise_only/simulate_agent_stepwise.py" _-ScriptEditor _R "<repo>/scenarios/s3_noise_only/simulate_agent_stepwise.py" _-ScriptEditor _R "<repo>/scenarios/s3_noise_only/simulate_agent_stepwise.py" _-ScriptEditor _R "<repo>/scenarios/s3_noise_only/simulate_agent_stepwise.py"

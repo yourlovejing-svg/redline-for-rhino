@@ -1,0 +1,41 @@
+{
+  "scenario": "s1_tower_proposal",
+  "story": "Agent asked to 'densify block 7 with towers'. It adds three towers (T3 is a 140 m tower straddling the east street - the one a designer must reject), deletes low building C, nudges D and E, raises F, reclassifies G, highlights H, renames the existing tower, rotates I 15 degrees - and produces float noise on A, B and the terrain that must NOT be reported.",
+  "written_by": "hand, from the scenario intent (spec.session_tower_proposal) - not derived from the diff engine",
+  "baseline_object_count": 50,
+  "counts": {"added": 3, "removed": 1, "modified": 7},
+  "unchanged": 42,
+  "id_remaps": [],
+  "must_not_change": ["bldg_a", "bldg_b", "terrain", "label", "park", "st_east", "tree_1", "bollard_01"],
+  "changes": [
+    {"ref": "add_t1", "summary_contains": "Tower T1", "intent": "Added tower T1 (75 m) where building C was", "type": "added",
+     "after_key": "tower_t1", "kind": "extrusion", "layer": "Massing::Towers", "step": 1},
+    {"ref": "add_t2", "intent": "Added tower T2 (45 m) on the north edge", "type": "added",
+     "after_key": "tower_t2", "kind": "extrusion", "layer": "Massing::Towers", "step": 1},
+    {"ref": "add_t3", "summary_contains": "Tower T3", "intent": "Added tower T3 (140 m) ACROSS the east street - bad, reject in demo", "type": "added",
+     "after_key": "tower_t3", "kind": "extrusion", "layer": "Massing::Towers", "step": 1},
+    {"ref": "del_c", "summary_contains": "Building C", "intent": "Deleted building C", "type": "removed",
+     "before_key": "bldg_c", "kind": "extrusion", "layer": "Massing::Base", "step": 2},
+    {"ref": "move_d", "summary_contains": "4.00 m east", "intent": "Moved building D 4 m east", "type": "modified", "key": "bldg_d",
+     "aspects_one_of": [["transform"]], "translation": [4.0, 0.0, 0.0], "rematched": false, "step": 3},
+    {"ref": "move_e", "summary_contains": "3.50 m south", "intent": "Moved building E 3.5 m south", "type": "modified", "key": "bldg_e",
+     "aspects_one_of": [["transform"]], "translation": [0.0, -3.5, 0.0], "rematched": false, "step": 4},
+    {"ref": "raise_f", "summary_contains": "Height 18.0", "intent": "Raised building F from 18 m to 33 m", "type": "modified", "key": "bldg_f",
+     "aspects_one_of": [["geometry"]], "translation": null, "rematched": false, "step": 5},
+    {"ref": "layer_g", "summary_contains": "Massing::Towers", "intent": "Building G moved to layer Massing::Towers", "type": "modified", "key": "bldg_g",
+     "aspects_one_of": [["layer"]], "translation": null, "rematched": false, "step": 5},
+    {"ref": "color_h", "summary_contains": "#ff8c00", "intent": "Building H recolored orange (object color)", "type": "modified", "key": "bldg_h",
+     "aspects_one_of": [["color"], ["color", "attributes"]], "translation": null, "rematched": false, "step": 5},
+    {"ref": "rename_tower", "summary_contains": "Tower 1 (existing)", "intent": "Existing tower renamed 'Tower 1 (existing)'", "type": "modified",
+     "key": "tower_existing", "aspects_one_of": [["name"]], "translation": null, "rematched": false, "step": 5},
+    {"ref": "rotate_i", "summary_contains": "Rotated 15", "intent": "Building I rotated 15 degrees about its centre", "type": "modified", "key": "bldg_i",
+     "aspects_one_of": [["transform"], ["geometry"], ["geometry", "transform"]], "translation": null,
+     "rematched": false, "step": 6,
+     "note": "Intent is 'transform'. The contract's shape_sig (sorted bbox extents) is not rotation-invariant, so 'geometry' is tolerated but reported as a soft finding."}
+  ],
+  "e2e_decisions": {
+    "reject": ["add_t3", "del_c", "raise_f", "layer_g"],
+    "accept": ["add_t1", "add_t2", "move_d", "move_e", "color_h", "rename_tower", "rotate_i"]
+  },
+  "demo_decisions": {"reject": ["add_t3"], "accept": "all others"}
+}

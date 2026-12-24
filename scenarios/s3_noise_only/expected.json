@@ -1,0 +1,12 @@
+{
+  "scenario": "s3_noise_only",
+  "story": "An agent 'tidies up': re-commits identical attributes on all base buildings, moves B by 0.3 mm (below the 1 mm model tolerance), moves D +0.1 m three times then -0.3 m, spins the terrain a full turn in three 120-degree steps, nudges curves by 1e-9 m. Every object is touched; nothing meaningful changed. The review must be EMPTY - a review tool that cries wolf is useless.",
+  "written_by": "hand, from the scenario intent (spec.session_noise_only) - not derived from the diff engine",
+  "baseline_object_count": 50,
+  "counts": {"added": 0, "removed": 0, "modified": 0},
+  "unchanged": 50,
+  "id_remaps": [],
+  "must_not_change": ["bldg_a", "bldg_b", "bldg_d", "terrain", "park", "st_east"],
+  "changes": [],
+  "e2e_decisions": {"reject": [], "accept": []}
+}

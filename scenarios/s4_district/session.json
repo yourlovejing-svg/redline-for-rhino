@@ -1,0 +1,176 @@
+{
+ "brief": "Increase sellable floor area by about 15% without changing the site boundary. Use the riverfront, make blocks bigger where you can, and let heavier industry use the land next to the boulevard.",
+ "steps": [
+  {
+   "label": "Widen blocks along GF-3",
+   "ops": [
+    {
+     "op": "set_points",
+     "key": "gf3",
+     "points": [
+      [
+       546.0,
+       200
+      ],
+      [
+       564.0,
+       200
+      ],
+      [
+       564.0,
+       660.0
+      ],
+      [
+       546.0,
+       660.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Add riverside towers",
+   "ops": [
+    {
+     "op": "add",
+     "spec": {
+      "key": "agent_tower1",
+      "id": "a65d6180-d7c0-5dc9-a1f5-1494f208505a",
+      "layer": "UD::09_Buildings",
+      "name": "Riverside Tower 1",
+      "color": null,
+      "geom": {
+       "type": "extrusion",
+       "footprint": [
+        [
+         700.0,
+         668
+        ],
+        [
+         734.0,
+         668
+        ],
+        [
+         734.0,
+         702
+        ],
+        [
+         700.0,
+         702
+        ]
+       ],
+       "z0": 0.0,
+       "height": 84.0
+      },
+      "user": {
+       "ud.id": "BLD-RIVER-1",
+       "ud.role": "building",
+       "ud.stage": "S9_buildings",
+       "ud.typology": "tower",
+       "ud.floors": "24",
+       "ud.landuse": "residential",
+       "ud.derived_from": "RP"
+      }
+     }
+    },
+    {
+     "op": "add",
+     "spec": {
+      "key": "agent_tower2",
+      "id": "64138d56-f14c-579d-93f0-79b7f15f3c08",
+      "layer": "UD::09_Buildings",
+      "name": "Riverside Tower 2",
+      "color": null,
+      "geom": {
+       "type": "extrusion",
+       "footprint": [
+        [
+         790.0,
+         668
+        ],
+        [
+         824.0,
+         668
+        ],
+        [
+         824.0,
+         702
+        ],
+        [
+         790.0,
+         702
+        ]
+       ],
+       "z0": 0.0,
+       "height": 84.0
+      },
+      "user": {
+       "ud.id": "BLD-RIVER-2",
+       "ud.role": "building",
+       "ud.stage": "S9_buildings",
+       "ud.typology": "tower",
+       "ud.floors": "24",
+       "ud.landuse": "residential",
+       "ud.derived_from": "RP"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "Realign Collector 2",
+   "ops": [
+    {
+     "op": "translate",
+     "key": "st_ST-C2",
+     "vector": [
+      0,
+      12,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Rezone for heavier industry",
+   "ops": [
+    {
+     "op": "set_user",
+     "key": "par_P-E2-2-1",
+     "values": {
+      "ud.landuse": "industrial"
+     },
+     "color": [
+      150,
+      110,
+      170
+     ]
+    },
+    {
+     "op": "set_user",
+     "key": "par_P-E2-2-2",
+     "values": {
+      "ud.landuse": "industrial"
+     },
+     "color": [
+      150,
+      110,
+      170
+     ]
+    },
+    {
+     "op": "set_user",
+     "key": "par_P-E2-3-2",
+     "values": {
+      "ud.landuse": "industrial"
+     },
+     "color": [
+      150,
+      110,
+      170
+     ]
+    }
+   ]
+  }
+ ]
+}

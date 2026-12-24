@@ -1,0 +1,65 @@
+{
+ "id": "us-phased-master-plan",
+ "title": "Phased master plan, US city (Marsh Yards, fictional)",
+ "version": "0.1",
+ "units": "us",
+ "description": "Checks for a phased, negotiated master-plan approval of the kind many US cities use (planned development area, planned unit development). The numbers belong to the fictional Marsh Yards test case; replace them with your own approval's.",
+ "stages": [{"id": "S0_base", "name": "Base & context", "layer": "UD::00_Base", "roles": ["site", "river", "wetland", "flood_zone", "highway", "rail", "transit_station", "context_street"], "depends_on": [], "locked": true}, {"id": "S4_phases", "name": "Phasing & program", "layer": "UD::04_Phases", "roles": ["phase", "zone"], "depends_on": ["S0_base"], "gate": "The city approves the master plan"}, {"id": "S5_open_space", "name": "Open-space system", "layer": "UD::05_OpenSpace", "roles": ["open_space"], "depends_on": ["S4_phases"], "gate": "Designer approves the open-space framework"}, {"id": "S6_streets", "name": "Street network", "layer": "UD::06_Streets", "roles": ["street"], "depends_on": ["S5_open_space"], "gate": "Designer approves the street framework"}, {"id": "S7_parcels", "name": "Blocks & parcels", "layer": "UD::07_Parcels", "roles": ["block", "parcel"], "depends_on": ["S6_streets"]}, {"id": "S8_landuse", "name": "Parcel land use", "layer": "UD::07_Parcels", "roles": [], "attribute": "ud.landuse", "depends_on": ["S7_parcels"], "gate": "Designer approves the land-use plan"}, {"id": "S9_buildings", "name": "Massing", "layer": "UD::09_Buildings", "roles": ["building"], "depends_on": ["S8_landuse"], "gate": "Designer approves the massing"}],
+ "assumptions": {
+  "unit_gfa_sf": 1000,
+  "household_size": 2.1,
+  "job_gfa_sf": 300,
+  "grade_ft": 10.0,
+  "cap_change_note": "Raising phase caps, total floor area or FAR needs an amendment to the approval.",
+  "code_steps": [
+   {"height_ft": 75, "name": "high-rise rules", "source": "IBC ch. 2: occupied floor more than 75 ft above fire-department access; some states differ (Massachusetts: 70 ft of building height). Building height is used here as a proxy"},
+   {"height_ft": 85, "name": "light wood frame ends", "source": "IBC Table 504.3: 85 ft for sprinklered Group R in Type IIIA; podium and mass-timber types differ"}
+  ],
+  "floor_height_m": {"default": 3.2, "townhouse": 3.35},
+  "residential_uses": ["residential", "senior_housing"],
+  "employment_uses": ["lab", "office", "retail", "hotel", "civic"],
+  "gfa_excluded_uses": ["parking"]
+ },
+ "typology_landuse": {
+  "townhouse": ["residential", "senior_housing"],
+  "midrise": ["residential", "senior_housing", "hotel", "office"],
+  "tower": ["residential", "hotel", "office"],
+  "office": ["office", "lab"]
+ },
+ "rules": [
+  {"id": "M01", "kind": "phase_cap", "stage": "S9_buildings", "severity": "error", "title": "Each phase stays within its approved program",
+   "params": {"phases": {"1": {"residential_sf": 1045000, "nonresidential_sf": 785000, "total_sf": 1830000, "active_ground_sf": 113000}, "2": {"residential_sf": 1105000, "nonresidential_sf": 25000, "total_sf": 1130000, "active_ground_sf": 22000}, "3": {"residential_sf": 830000, "nonresidential_sf": 390000, "total_sf": 1220000, "active_ground_sf": 22000}, "4": {"residential_sf": 1225000, "nonresidential_sf": 360000, "total_sf": 1585000}}},
+   "rationale": "A phased approval fixes housing, other uses and active ground floor phase by phase.", "source": "fictional approval, program table"},
+  {"id": "M02", "kind": "max_metric", "stage": "S9_buildings", "severity": "error", "title": "Total floor area within the approved maximum",
+   "params": {"metric": "gfa_m2", "max_sf": 5780000}, "rationale": "One ceiling for the whole plan.", "source": "fictional approval"},
+  {"id": "M03", "kind": "max_metric", "stage": "S9_buildings", "severity": "error", "title": "Floor area ratio within 1.59",
+   "params": {"metric": "gross_far", "max": 1.59}, "rationale": "Maximum FAR across the plan area.", "source": "fictional approval"},
+  {"id": "M04", "kind": "max_height", "stage": "S9_buildings", "severity": "error", "title": "Heights step from 40 ft on Alder Street to 180 ft at the Common",
+   "params": {"max_ft": 180, "bands": [
+     {"near_ids": ["ST-ALDER"], "within_ft": 60, "max_ft": 40, "name": "Alder Street"},
+     {"near_ids": ["ST-ALDER"], "within_ft": 190, "max_ft": 85, "name": "Alder Street (second row)"}]},
+   "rationale": "The far side of Alder Street is houses.", "source": "fictional approval"},
+  {"id": "M05", "kind": "min_elevation", "stage": "S9_buildings", "severity": "error", "title": "First floors above the design flood elevation",
+   "params": {"min_ft": 12.0, "datum": "city datum", "stricter": [{"landuse": ["residential", "senior_housing"], "min_ft": 13.0, "name": "ground-floor residential"}]},
+   "rationale": "Mill Creek floods.", "source": "fictional approval"},
+  {"id": "M06", "kind": "min_metric", "stage": "S5_open_space", "severity": "error", "title": "At least 25% of the site is public open space",
+   "params": {"metric": "open_space_share", "min": 0.25}, "rationale": "Promised to the neighborhood.", "source": "fictional approval"},
+  {"id": "M07", "kind": "min_area", "stage": "S5_open_space", "severity": "error", "title": "The Common keeps its 7 acres of flood storage",
+   "params": {"ids": ["OS-COMMON"], "min_ac": 7.0}, "rationale": "It holds the creek's overflow.", "source": "fictional approval"},
+  {"id": "M08", "kind": "no_overlap", "stage": "S7_parcels", "severity": "error", "title": "Development stays out of public open space",
+   "params": {"subject_roles": ["parcel", "building"], "protected_roles": ["open_space"], "protected_name": "public open space", "min_overlap_sf": 50},
+   "rationale": "Framework principle.", "source": "design framework"},
+  {"id": "M09", "kind": "clearance", "stage": "S9_buildings", "severity": "error", "title": "Buildings stay 100 ft from Mill Creek",
+   "params": {"roles": ["building"], "near_ids": ["MILL-CREEK"], "min_ft": 100, "name": "Mill Creek"},
+   "rationale": "Riverfront buffer.", "source": "fictional approval"},
+  {"id": "M10", "kind": "walk_distance", "stage": "S7_parcels", "severity": "warning", "title": "Most homes within a 10-minute walk of the station",
+   "params": {"roles": ["parcel"], "landuse": ["residential", "senior_housing"], "target_roles": ["transit_station"], "target_name": "the station", "max_ft": 2640, "min_share": 0.5, "access_ft": 150},
+   "rationale": "Transit-oriented development half-mile walkshed.", "source": "reviewer standard"},
+  {"id": "M11", "kind": "frontage", "stage": "S7_parcels", "severity": "error", "title": "Every parcel is served by a street",
+   "params": {"roles": ["parcel"], "tol_ft": 40}, "rationale": "Subdivision practice.", "source": "design framework"},
+  {"id": "M12", "kind": "inside_parcel", "stage": "S9_buildings", "severity": "error", "title": "Buildings stand inside their parcel",
+   "params": {"tol_ft": 2}, "rationale": "Subdivision practice.", "source": "design framework"},
+  {"id": "M13", "kind": "max_metric", "stage": "S9_buildings", "severity": "warning", "title": "Residential parking at or below 0.75 spaces per home",
+   "params": {"metric": "parking_per_home", "max": 0.75}, "rationale": "Overall maximum ratio.", "source": "fictional approval"}
+ ]
+}

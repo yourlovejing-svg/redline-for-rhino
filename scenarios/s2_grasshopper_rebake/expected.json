@@ -1,0 +1,31 @@
+{
+  "scenario": "s2_grasshopper_rebake",
+  "story": "A Grasshopper definition re-bakes the 5 park trees: identical geometry and attributes, brand-new GUIDs. A naive diff would show 5 deletions + 5 additions; the review must show NOTHING for them (id remaps only). Then an agent script deletes 3 of the 20 identical bollards and re-adds 3 identical bollards on the park's north edge: the review should pair them as 3 rematched moves (not 3 adds + 3 deletes).",
+  "written_by": "hand, from the scenario intent (spec.session_grasshopper_rebake) - not derived from the diff engine",
+  "baseline_object_count": 50,
+  "counts": {"added": 0, "removed": 0, "modified": 3},
+  "unchanged": 42,
+  "unchanged_note": "42 = 50 baseline - 3 relocated bollards - 5 re-baked trees. Convention agreed with another module (documented in core/diff.py): Review.unchanged EXCLUDES id remaps; the UI shows them separately ('5 re-created, same geometry').",
+  "id_remaps": [["tree_1", "tree_1_rebaked"], ["tree_2", "tree_2_rebaked"], ["tree_3", "tree_3_rebaked"],
+                ["tree_4", "tree_4_rebaked"], ["tree_5", "tree_5_rebaked"]],
+  "must_not_change": ["bollard_01", "bollard_02", "bollard_20", "park", "bldg_a"],
+  "changes": [
+    {"ref": "bollard_move_1", "intent": "Bollard relocated to the park's north edge (delete + re-add, rematched)",
+     "type": "modified", "summary_contains": "29.5 m north", "before_key_in": ["bollard_03", "bollard_09", "bollard_15"],
+     "after_key_in": ["bollard_new_1", "bollard_new_2", "bollard_new_3"],
+     "aspects_one_of": [["transform"]], "translation": "rigid", "rematched": true, "step": 2},
+    {"ref": "bollard_move_2", "intent": "Bollard relocated to the park's north edge (delete + re-add, rematched)",
+     "type": "modified", "summary_contains": "29.5 m north", "before_key_in": ["bollard_03", "bollard_09", "bollard_15"],
+     "after_key_in": ["bollard_new_1", "bollard_new_2", "bollard_new_3"],
+     "aspects_one_of": [["transform"]], "translation": "rigid", "rematched": true, "step": 2},
+    {"ref": "bollard_move_3", "intent": "Bollard relocated to the park's north edge (delete + re-add, rematched)",
+     "type": "modified", "summary_contains": "29.5 m north", "before_key_in": ["bollard_03", "bollard_09", "bollard_15"],
+     "after_key_in": ["bollard_new_1", "bollard_new_2", "bollard_new_3"],
+     "aspects_one_of": [["transform"]], "translation": "rigid", "rematched": true, "step": 2}
+  ],
+  "e2e_decisions": {
+    "reject": ["the change whose after_key is bollard_new_1"],
+    "accept": ["the other two bollard moves"],
+    "final_state": "bollard_new_1 gone; the bollard it was paired with is back at its original position WITH ITS ORIGINAL GUID; trees keep their re-baked GUIDs"
+  }
+}
